@@ -6,7 +6,7 @@ Rua Augusto Bozatto - Mauá – São Paulo
 Telefone Residencial: (11) 4309-1433 |  Telefone Celular: (11) 96441-7670
 E-mail: kaio3600@gmail.com
 
-Resumo de Qualificação
+Resumo de Qualificação\n
 •	Profissional cursando 5º semestre em Ciência da Computação na FEI.
 •	Conhecimentos em (HTML, JavaScript, CSS, Word, Excel, Power Point, One Note, Português Estruturado, Java, Android Studio, Gimp, Inkscape, Kompose, Python, C, SQL, POO, WordPress, Construção de relatórios com Power BI, Desenvolvimento de um processo de BI) Adquiridos através da faculdade e cursos.
 •	Atualmente buscando oportunidade em um ambiente desafiador onde possa expandir conhecimentos e contribuir para o time.
