@@ -3,7 +3,9 @@ Kaio Henrique da Silva Souza
 
 Brasileiro, 21 anos, Solteiro.
 Rua Augusto Bozatto - Mauá – São Paulo
+
 Telefone Residencial: (11) 4309-1433 |  Telefone Celular: (11) 96441-7670
+
 E-mail: kaio3600@gmail.com
 
 Resumo de Qualificação
@@ -19,6 +21,11 @@ Experiência Acadêmica
 
 * Cursando Ciência da Computação 
 FEI - Fundação Educacional Inaciana – Cursando 5º semestre (Noturno)
+
+Experiência Profissional
+Atual - Oficina do seu Jão
+* Otimização de plataforma
+* Freelancer
 
 Cursos
 
