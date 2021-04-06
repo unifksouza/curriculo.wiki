@@ -6,7 +6,8 @@ Rua Augusto Bozatto - Mauá – São Paulo
 Telefone Residencial: (11) 4309-1433 |  Telefone Celular: (11) 96441-7670
 E-mail: kaio3600@gmail.com
 
-Resumo de Qualificação\n
+Resumo de Qualificação
+
 •	Profissional cursando 5º semestre em Ciência da Computação na FEI.
 •	Conhecimentos em (HTML, JavaScript, CSS, Word, Excel, Power Point, One Note, Português Estruturado, Java, Android Studio, Gimp, Inkscape, Kompose, Python, C, SQL, POO, WordPress, Construção de relatórios com Power BI, Desenvolvimento de um processo de BI) Adquiridos através da faculdade e cursos.
 •	Atualmente buscando oportunidade em um ambiente desafiador onde possa expandir conhecimentos e contribuir para o time.
@@ -18,6 +19,7 @@ Experiência Acadêmica
 FEI - Fundação Educacional Inaciana – Cursando 5º semestre (Noturno)
 
 Cursos
+
 •	Alura – Python 3 parte 2: Avançando na linguagem (2021) – 12 horas.
 •	Alura – Python 3 parte 1: Introdução à nova versão da linguagem (2021) – 12 horas.
 •	Alura - ETL com Integration Services: Modelo de dados (2021) – 6 horas.
