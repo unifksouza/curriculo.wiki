@@ -12,6 +12,7 @@ Experiência Acadêmica:
 FEI - Fundação Educacional Inaciana – Cursando 5º semestre (Noturno)
 
 Experiência Profissional:
+
 Atual - Oficina do seu Jão
 * Otimização de plataforma
 * Freelancer
