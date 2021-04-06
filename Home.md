@@ -17,6 +17,7 @@ Resumo de Qualificação
 
 Idioma: Inglês – Intermediário.
 
+
 Experiência Acadêmica
 
 * Cursando Ciência da Computação 
@@ -26,6 +27,7 @@ Experiência Profissional
 Atual - Oficina do seu Jão
 * Otimização de plataforma
 * Freelancer
+
 
 Cursos
 
