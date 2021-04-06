@@ -8,6 +8,7 @@ Telefone Residencial: (11) 4309-1433 |  Telefone Celular: (11) 96441-7670
 
 E-mail: kaio3600@gmail.com
 
+
 Resumo de Qualificação
 
 * Profissional cursando 5º semestre em Ciência da Computação na FEI.
